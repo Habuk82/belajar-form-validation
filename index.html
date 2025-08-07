@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Belajar Validasi Form</title>
+    <style>
+        body { font-family: sans-serif; }
+        .error { color: red; list-style: none; padding: 0; }
+    </style>
+</head>
+<body>
+
+    <h2>Buat Akun</h2>
+        <div id="error"></div>
+          <form id="form" action="/" method="GET">
+        <div>
+        <div>
+            <label for="name">Nama Pengguna:</label><br>
+            <input id="name" name="name" type="text"required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label><br>
+            <input id="password" name="password" type="password"required>
+        </div>
+        <br>
+        <button type="submit">Daftar</button>
+    </form>
+
+    <ul id="error-messages" class="error"></ul>
+
+    <script src="index.js"></script>
+</body>
+</html>
+</body>
+</html>
